@@ -1,6 +1,6 @@
 •Instals squid
 
-Sudo apt install squid
+`Sudo apt install squid`
 
 •Setelah di install kemudian edit squid dengan perintah:
 
