@@ -52,10 +52,10 @@ forwarded_for off deny_info http://192.168.1.1/error.html terlarang
 
 •	Untuk memastikan konfigurasi benar masukan perintah:
 
-“squid –k reconfigure”
+`“squid –k reconfigure”`
 
 •	Restart squid dengan perintah:
 
-`Service squid restart.`
+`Service squid restart`
 
 Untuk mengeceknya anda dapat menggunakan client dengan mencoba browsing ke alamat web yang di blok kita. Jika berhasil akan muncul teks yang ada pada file error.html.> ````````````
