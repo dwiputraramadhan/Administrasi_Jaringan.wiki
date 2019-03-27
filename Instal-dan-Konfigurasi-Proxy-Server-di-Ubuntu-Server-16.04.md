@@ -1,4 +1,4 @@
-•Instals squid
+•Instal squid
 
 `Sudo apt install squid`
 
